@@ -1,0 +1,19 @@
+replicaCount: 2
+
+image:
+  repository: sunr4de/devops-demo
+  tag: "fd47e63"
+  pullPolicy: IfNotPresent
+
+service:
+  type: ClusterIP
+  port: 80
+  targetPort: 8000
+
+resources:
+  requests:
+    cpu: 50m
+    memory: 64Mi
+  limits:
+    cpu: 200m
+    memory: 128Mi
