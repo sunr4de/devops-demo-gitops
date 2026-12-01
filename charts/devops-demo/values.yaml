@@ -2,7 +2,7 @@ replicaCount: 2
 
 image:
   repository: sunr4de/devops-demo
-  tag: "a22934f"
+  tag: "f8b8d39"
   pullPolicy: IfNotPresent
 
 service:
